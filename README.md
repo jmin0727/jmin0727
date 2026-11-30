@@ -64,6 +64,10 @@ I enjoy understanding not only **how to train a model**, but also how to make it
 
 <br>
 
+**현재** — AI · 머신러닝 과정 수강 중 `진행 중`
+
+<br>
+
 > **Learn deeply. Build deliberately. Improve continuously.**
 
 </td>
@@ -101,7 +105,7 @@ I enjoy understanding not only **how to train a model**, but also how to make it
 
 <div align="center">
 
-![Purple mint blue neon accent](https://capsule-render.vercel.app/api?type=rect&color=0:7B61FF,50:00E5B0,100:4F7CFF&height=4&section=header&width=55%)
+![accent](https://capsule-render.vercel.app/api?type=rect&color=0:7B61FF,50:00E5B0,100:4F7CFF&height=4&section=header&width=55%)
 
 </div>
 
@@ -111,127 +115,7 @@ I enjoy understanding not only **how to train a model**, but also how to make it
 
 <div align="center">
 
-## `02` — ENGINEERING MINDSET
-
-<br>
-
-<table align="center" width="92%">
-<tr>
-
-<td width="25%" align="center" valign="top">
-
-### `01`
-
-<br>
-
-🔍
-
-<br><br>
-
-<sub><b>UNDERSTAND</b></sub>
-
-<br><br>
-
-<sub>
-Problem<br>
-Data
-</sub>
-
-<br><br><br>
-
-</td>
-
-<td width="25%" align="center" valign="top">
-
-### `02`
-
-<br>
-
-🧪
-
-<br><br>
-
-<sub><b>EXPERIMENT</b></sub>
-
-<br><br>
-
-<sub>
-Train<br>
-Evaluate
-</sub>
-
-<br><br><br>
-
-</td>
-
-<td width="25%" align="center" valign="top">
-
-### `03`
-
-<br>
-
-🚀
-
-<br><br>
-
-<sub><b>DEPLOY</b></sub>
-
-<br><br>
-
-<sub>
-Model<br>
-Service
-</sub>
-
-<br><br><br>
-
-</td>
-
-<td width="25%" align="center" valign="top">
-
-### `04`
-
-<br>
-
-⚙️
-
-<br><br>
-
-<sub><b>IMPROVE</b></sub>
-
-<br><br>
-
-<sub>
-Monitor<br>
-Iterate
-</sub>
-
-<br><br><br>
-
-</td>
-
-</tr>
-</table>
-
-<br>
-
-![Purple mint blue neon accent](https://capsule-render.vercel.app/api?type=rect&color=0:7B61FF,50:00E5B0,100:4F7CFF&height=4&section=header&width=55%)
-
-<br><br>
-
-```text
-UNDERSTAND  →  EXPERIMENT  →  DEPLOY  →  IMPROVE
-```
-
-</div>
-
-<br>
-
----
-
-<div align="center">
-
-## `03` — TECH STACK
+## `02` — TECH STACK
 
 <br>
 
@@ -262,7 +146,7 @@ UNDERSTAND  →  EXPERIMENT  →  DEPLOY  →  IMPROVE
 
 <br><br>
 
-![Purple mint blue neon accent](https://capsule-render.vercel.app/api?type=rect&color=0:7B61FF,50:00E5B0,100:4F7CFF&height=4&section=header&width=55%)
+![accent](https://capsule-render.vercel.app/api?type=rect&color=0:7B61FF,50:00E5B0,100:4F7CFF&height=4&section=header&width=55%)
 
 </div>
 
@@ -272,76 +156,139 @@ UNDERSTAND  →  EXPERIMENT  →  DEPLOY  →  IMPROVE
 
 <div align="center">
 
-## `04` — ML LIFECYCLE
+## `03` — PROJECTS
+
+</div>
+
+<br>
+
+### 🚀 Featured
+
+| 프로젝트 | 내용 | 스택 |
+|---|---|---|
+| [**SalesFlow**](https://github.com/jmin0727/My_Workspace/tree/main/2610_semi_progect) | 세미 프로젝트 — 데이터 수집부터 서비스까지 | `Python` `Flask` |
+| [**prj_nutrient**](https://github.com/jmin0727/My_Workspace/tree/main/prj_nutrient) | 음식 이미지 객체 검출 · 영양정보 매칭 | `YOLO` `OpenCV` |
+
+<br>
+
+### 📂 Repositories
+
+| 저장소 | 내용 |
+|---|---|
+| [**My_Workspace**](https://github.com/jmin0727/My_Workspace) | Python · Web · ML · DL · CV 학습 기록 `진행 중` |
+| [**SQL_workspace**](https://github.com/jmin0727/SQL_workspace) | Oracle SQL — 조인 · 그룹 · 서브쿼리 · 실무형 실습 |
+| [**docker_workspace**](https://github.com/jmin0727/docker_workspace) | Docker 기반 DL · NLP 실습 환경 |
+
+<br>
+
+<div align="center">
+
+![accent](https://capsule-render.vercel.app/api?type=rect&color=0:7B61FF,50:00E5B0,100:4F7CFF&height=4&section=header&width=55%)
+
+</div>
+
+<br>
+
+---
+
+<div align="center">
+
+## `04` — HOW I WORK
 
 <br>
 
 <table align="center" width="92%">
 <tr>
 
-<td align="center" width="14%">
+<td width="25%" align="center" valign="top">
 
 ### `01`
 
-**Problem**
-
-</td>
-
-<td align="center" width="14%">
-
-→
-
-</td>
-
-<td align="center" width="14%">
-
-### `02`
-
-**Data**
-
-</td>
-
-<td align="center" width="14%">
-
-→
-
-</td>
-
-<td align="center" width="14%">
-
-### `03`
-
-**Model**
-
-</td>
-
-<td align="center" width="14%">
-
-→
-
-</td>
-
-<td align="center" width="14%">
-
-### `04`
-
-**Evaluate**
-
-</td>
-
-</tr>
-
-<tr>
-
-<td colspan="7" align="center">
-
 <br>
 
-⬇
+🔍
 
 <br><br>
 
-### **Deploy → Monitor → Improve**
+<sub><b>UNDERSTAND</b></sub>
+
+<br><br>
+
+<sub>
+Problem<br>
+Data
+</sub>
+
+<br><br>
+
+</td>
+
+<td width="25%" align="center" valign="top">
+
+### `02`
+
+<br>
+
+🧪
+
+<br><br>
+
+<sub><b>EXPERIMENT</b></sub>
+
+<br><br>
+
+<sub>
+Train<br>
+Evaluate
+</sub>
+
+<br><br>
+
+</td>
+
+<td width="25%" align="center" valign="top">
+
+### `03`
+
+<br>
+
+🚀
+
+<br><br>
+
+<sub><b>DEPLOY</b></sub>
+
+<br><br>
+
+<sub>
+Model<br>
+Service
+</sub>
+
+<br><br>
+
+</td>
+
+<td width="25%" align="center" valign="top">
+
+### `04`
+
+<br>
+
+⚙️
+
+<br><br>
+
+<sub><b>IMPROVE</b></sub>
+
+<br><br>
+
+<sub>
+Monitor<br>
+Iterate
+</sub>
+
+<br><br>
 
 </td>
 
@@ -350,7 +297,19 @@ UNDERSTAND  →  EXPERIMENT  →  DEPLOY  →  IMPROVE
 
 <br>
 
-![Purple mint blue neon accent](https://capsule-render.vercel.app/api?type=rect&color=0:7B61FF,50:00E5B0,100:4F7CFF&height=4&section=header&width=55%)
+```text
+UNDERSTAND  →  EXPERIMENT  →  DEPLOY  →  IMPROVE
+```
+
+<br>
+
+### *Don't just make it work.*
+
+### **Understand why it works.**
+
+<br>
+
+![accent](https://capsule-render.vercel.app/api?type=rect&color=0:7B61FF,50:00E5B0,100:4F7CFF&height=4&section=header&width=55%)
 
 </div>
 
@@ -401,190 +360,6 @@ UNDERSTAND  →  EXPERIMENT  →  DEPLOY  →  IMPROVE
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://streak-stats.demolab.com?user=jmin0727&hide_border=true&background=00000000&ring=9B8CFF&fire=00E5B0&currStreakLabel=9B8CFF&sideLabels=C9D1D9&dates=8B949E"
-  >
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://streak-stats.demolab.com?user=jmin0727&hide_border=true&background=00000000&ring=6657E8&fire=00A98F&currStreakLabel=6657E8&sideLabels=24292F&dates=57606A"
-  >
-  <img
-    src="https://streak-stats.demolab.com?user=jmin0727&hide_border=true&background=00000000&ring=6657E8&fire=00A98F&currStreakLabel=6657E8&sideLabels=24292F&dates=57606A"
-    width="70%"
-    alt="GitHub Contribution Streak"
-  >
-</picture>
-
-<br><br>
-
-![Purple mint blue neon accent](https://capsule-render.vercel.app/api?type=rect&color=0:7B61FF,50:00E5B0,100:4F7CFF&height=4&section=header&width=55%)
-
-</div>
-
-<br>
-
----
-
-<div align="center">
-
-## `06` — PROJECTS
-
-<br>
-
-<table align="center" width="94%">
-<tr>
-
-<td width="33%" align="center" valign="top">
-
-### `01`
-
-## 📊 DATA
-
-**Data → Insight**
-
-<br>
-
-EDA  
-Visualization  
-Feature Engineering  
-Data Processing
-
-<br>
-
-`PROJECTS`
-
-</td>
-
-<td width="33%" align="center" valign="top">
-
-### `02`
-
-## 🤖 MACHINE LEARNING
-
-**Data → Model**
-
-<br>
-
-Classification  
-Regression  
-Optimization  
-Ensemble
-
-<br>
-
-`PROJECTS`
-
-</td>
-
-<td width="33%" align="center" valign="top">
-
-### `03`
-
-## 🧠 DEEP LEARNING
-
-**Model → Intelligence**
-
-<br>
-
-Neural Networks  
-CNN  
-Training  
-Evaluation
-
-<br>
-
-`PROJECTS`
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="33%" align="center" valign="top">
-
-### `04`
-
-## 👁️ COMPUTER VISION
-
-**Image → Understanding**
-
-<br>
-
-Classification  
-Detection  
-Image Processing
-
-<br>
-
-`PROJECTS`
-
-</td>
-
-<td width="33%" align="center" valign="top">
-
-### `05`
-
-## ⚙️ MLOps
-
-**Model → Production**
-
-<br>
-
-Serving  
-API  
-Docker  
-CI/CD  
-Monitoring
-
-<br>
-
-`PROJECTS`
-
-</td>
-
-<td width="33%" align="center" valign="top">
-
-### `06`
-
-## 🚀 AI ENGINEERING
-
-**Model → Service**
-
-<br>
-
-End-to-End  
-Deployment  
-Integration  
-Optimization
-
-<br>
-
-`PROJECTS`
-
-</td>
-
-</tr>
-</table>
-
-<br>
-
-![Purple mint blue neon accent](https://capsule-render.vercel.app/api?type=rect&color=0:7B61FF,50:00E5B0,100:4F7CFF&height=4&section=header&width=55%)
-
-</div>
-
-<br>
-
----
-
-<div align="center">
-
-## `07` — CONTRIBUTION
-
-<br>
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
     srcset="https://github-readme-activity-graph.vercel.app/graph?username=jmin0727&bg_color=00000000&color=C9D1D9&line=9B8CFF&point=00E5B0&area=true&hide_border=true"
   >
   <source
@@ -600,133 +375,7 @@ Optimization
 
 <br><br>
 
-![Purple mint blue neon accent](https://capsule-render.vercel.app/api?type=rect&color=0:7B61FF,50:00E5B0,100:4F7CFF&height=4&section=header&width=55%)
-
-</div>
-
-<br>
-
----
-
-<div align="center">
-
-## `08` — DEVELOPMENT PHILOSOPHY
-
-<br>
-
-<table align="center" width="92%">
-<tr>
-
-<td align="center" width="25%" valign="top">
-
-### 📖
-
-**LEARN**
-
-<br>
-
-<sub>
-Understand<br>
-the fundamentals.
-</sub>
-
-</td>
-
-<td align="center" width="25%" valign="top">
-
-### 🔨
-
-**BUILD**
-
-<br>
-
-<sub>
-Turn ideas<br>
-into code.
-</sub>
-
-</td>
-
-<td align="center" width="25%" valign="top">
-
-### 🐛
-
-**DEBUG**
-
-<br>
-
-<sub>
-Find the<br>
-actual problem.
-</sub>
-
-</td>
-
-<td align="center" width="25%" valign="top">
-
-### 🚀
-
-**IMPROVE**
-
-<br>
-
-<sub>
-Make it<br>
-better.
-</sub>
-
-</td>
-
-</tr>
-</table>
-
-<br>
-
-![Purple mint blue neon accent](https://capsule-render.vercel.app/api?type=rect&color=0:7B61FF,50:00E5B0,100:4F7CFF&height=4&section=header&width=55%)
-
-<br>
-
-### *Don't just make it work.*
-
-### **Understand why it works.**
-
-</div>
-
-<br>
-
----
-
-<div align="center">
-
-## `09` — CURRENT DIRECTION
-
-<br>
-
-```text
-AI / ML
-   │
-   ├── Machine Learning
-   ├── Deep Learning
-   ├── Computer Vision
-   │
-   └── MLOps
-         │
-         ├── Serving
-         ├── Deployment
-         ├── Monitoring
-         └── Automation
-                 │
-                 ↓
-          AI Engineering
-```
-
-<br>
-
-**From experimentation to production.**
-
-<br>
-
-![Purple mint blue neon accent](https://capsule-render.vercel.app/api?type=rect&color=0:7B61FF,50:00E5B0,100:4F7CFF&height=4&section=header&width=55%)
+![accent](https://capsule-render.vercel.app/api?type=rect&color=0:7B61FF,50:00E5B0,100:4F7CFF&height=4&section=header&width=55%)
 
 </div>
 
@@ -745,7 +394,11 @@ AI / ML
     media="(prefers-color-scheme: light)"
     srcset="https://capsule-render.vercel.app/api?type=waving&color=0:9BEBDD,45:D7F9F1,75:F1EEFF,100:FFFFFF&height=120&section=footer&animation=fadeIn"
   >
-  ![Purple mint blue neon accent](https://capsule-render.vercel.app/api?type=rect&color=0:7B61FF,50:00E5B0,100:4F7CFF&height=4&section=header&width=55%)
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:9BEBDD,45:D7F9F1,75:F1EEFF,100:FFFFFF&height=120&section=footer&animation=fadeIn"
+    width="100%"
+    alt=""
+  >
 </picture>
 
 ### `jmin0727`
