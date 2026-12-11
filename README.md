@@ -141,6 +141,7 @@ I enjoy understanding not only **how to train a model**, but also how to make it
 
 | 프로젝트 | 내용 | 스택 |
 |---|---|---|
+| [**용종 검출 AI의 병원 간 격차**](https://github.com/jmin0727/polyp-generalization-gap) | 병원이 바뀔 때 생기는 성능 격차의 원인 분해 · 개입 검증 | `YOLOv8` `U-Net` `Flask` |
 | [**SalesFlow**](https://github.com/jmin0727/My_Workspace/tree/main/2610_semi_progect) | 세미 프로젝트 — 데이터 수집부터 서비스까지 | `Python` `Flask` |
 | [**prj_nutrient**](https://github.com/jmin0727/My_Workspace/tree/main/prj_nutrient) | 음식 이미지 객체 검출 · 영양정보 매칭 | `YOLO` `OpenCV` |
 
